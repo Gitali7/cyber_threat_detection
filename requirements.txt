@@ -1,0 +1,7 @@
+pyod
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+torch
