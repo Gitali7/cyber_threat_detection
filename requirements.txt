@@ -1,7 +1,6 @@
-pyod
 streamlit
 pandas
 numpy
-scikit-learn
 matplotlib
-torch
+pyod
+scikit-learn
